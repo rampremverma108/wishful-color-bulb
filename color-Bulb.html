@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>color-Bulb</title>
+
+    <style>
+      .bulb-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      #circle {
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        border: 2px solid black;
+        margin-bottom: 20px;
+      }
+
+      .controls {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      #onBtn,
+      #offBtn {
+        background-color: #faebd7;
+        margin: 0.5rem;
+        color: black;
+        border: none;
+        padding: 2rem 0.2rem;
+        font-size: 16px;
+        cursor: pointer;
+        border: 1px solid black;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="section">
+      <h2>Wishful Color Bulb</h2>
+      <div class="bulb-container">
+        <div id="bulb" class="bulb"></div>
+
+        <p id="circle"></p>
+
+        <div class="controls">
+          <button id="onBtn" class="btn">ON</button>
+          <button id="offBtn" class="btn">OFF</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="Task2.js"></script>
+  </body>
+</html>
